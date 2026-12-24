@@ -1,0 +1,122 @@
+{
+  "samples": {
+    "area_perimeter_grade6": {
+      "score": 1.0,
+      "passed": true,
+      "items_verified": 18,
+      "readability": {
+        "support": 1.63,
+        "core": 3.66,
+        "extension": 9.49
+      },
+      "difficulty": {
+        "support": 1.55,
+        "core": 2.92,
+        "extension": 4.72
+      }
+    },
+    "fractions_grade5": {
+      "score": 1.0,
+      "passed": true,
+      "items_verified": 21,
+      "readability": {
+        "support": 0.38,
+        "core": 3.12,
+        "extension": 8.14
+      },
+      "difficulty": {
+        "support": 1.6,
+        "core": 3.52,
+        "extension": 4.14
+      }
+    },
+    "linear_equations_grade8": {
+      "score": 1.0,
+      "passed": true,
+      "items_verified": 21,
+      "readability": {
+        "support": -1.46,
+        "core": 2.38,
+        "extension": 7.58
+      },
+      "difficulty": {
+        "support": 1.72,
+        "core": 2.91,
+        "extension": 4.39
+      }
+    },
+    "percentages_grade7": {
+      "score": 1.0,
+      "passed": true,
+      "items_verified": 27,
+      "readability": {
+        "support": -1.23,
+        "core": 3.12,
+        "extension": 8.7
+      },
+      "difficulty": {
+        "support": 2.09,
+        "core": 3.6,
+        "extension": 5.2
+      }
+    }
+  },
+  "benchmark": {
+    "packages": 4800,
+    "packages_passing_all_checks": 4800,
+    "answer_items_recomputed": 104400,
+    "mean_ms_generate_and_check": 0.89,
+    "p95_ms_generate_and_check": 1.23,
+    "readability_fk_by_topic": {
+      "area_perimeter": {
+        "support": 1.63,
+        "core": 3.66,
+        "extension": 9.49
+      },
+      "fractions": {
+        "support": 0.38,
+        "core": 3.12,
+        "extension": 8.14
+      },
+      "linear_equations": {
+        "support": -1.46,
+        "core": 2.38,
+        "extension": 7.58
+      },
+      "percentages": {
+        "support": -1.23,
+        "core": 3.12,
+        "extension": 8.7
+      }
+    },
+    "difficulty_by_topic": {
+      "area_perimeter": {
+        "support": 1.54,
+        "core": 2.86,
+        "extension": 4.73
+      },
+      "fractions": {
+        "support": 1.58,
+        "core": 3.5,
+        "extension": 4.14
+      },
+      "linear_equations": {
+        "support": 1.74,
+        "core": 2.83,
+        "extension": 4.36
+      },
+      "percentages": {
+        "support": 2.13,
+        "core": 3.64,
+        "extension": 5.25
+      }
+    }
+  },
+  "mutation_test": {
+    "planted_errors": 1200,
+    "detected": 1200,
+    "detection_rate": 1.0,
+    "equivalent_rewrites": 400,
+    "false_alarms": 0
+  }
+}

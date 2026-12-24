@@ -1,0 +1,4 @@
+{"subject": "Mathematics", "grade": 8, "topic": "Solving linear equations",
+ "learning_objective": "solve two-step linear equations and equations with the variable on both sides",
+ "duration_minutes": 75, "class_profile": {"support": 4, "core": 12, "extension": 8},
+ "items_per_worksheet": 6, "seed": 11}

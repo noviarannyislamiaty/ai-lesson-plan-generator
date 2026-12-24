@@ -1,0 +1,378 @@
+{
+  "request": {
+    "subject": "Mathematics",
+    "grade": 6,
+    "topic": "Area and perimeter of rectangles, triangles and composite shapes",
+    "learning_objective": "calculate area and perimeter of rectangles, triangles and L-shaped figures",
+    "duration_minutes": 45,
+    "class_profile": {
+      "support": 3,
+      "core": 7,
+      "extension": 2
+    },
+    "items_per_worksheet": 5,
+    "seed": 3,
+    "client_name": "Brightpath Tutoring Co. (fictional)"
+  },
+  "plan": {
+    "title": "Area and Perimeter (Grade 6)",
+    "subject": "Mathematics",
+    "grade": 6,
+    "topic": "Area and Perimeter",
+    "duration_minutes": 45,
+    "objectives": [
+      {
+        "bloom_level": "Understand",
+        "verb": "explain",
+        "text": "Learners will explain the key vocabulary of area and perimeter (area, perimeter, square unit) using a visual model.",
+        "target_group": "support"
+      },
+      {
+        "bloom_level": "Apply",
+        "verb": "calculate",
+        "text": "Learners will calculate area and perimeter problems accurately: calculate area and perimeter of rectangles, triangles and L-shaped figures.",
+        "target_group": "all"
+      },
+      {
+        "bloom_level": "Analyze",
+        "verb": "analyze",
+        "text": "Learners will analyze worked solutions to locate the step where a common error occurs.",
+        "target_group": "core"
+      },
+      {
+        "bloom_level": "Evaluate",
+        "verb": "justify",
+        "text": "Learners will justify their method in a written sentence and critique a peer's claim about area and perimeter.",
+        "target_group": "extension"
+      }
+    ],
+    "materials": [
+      "Grid paper",
+      "Rulers",
+      "Square tiles",
+      "Differentiated worksheets (support / core / extension)"
+    ],
+    "phases": [
+      {
+        "name": "Warm-up",
+        "minutes": 7,
+        "teacher_actions": [
+          "Display the starter: Draw two different rectangles on grid paper that both have an area of 12 squares.",
+          "Cold-call three learners to share what they notice."
+        ],
+        "student_actions": [
+          "Work on mini whiteboards individually, then compare with a partner."
+        ],
+        "differentiation": "Support group receives a partially completed model."
+      },
+      {
+        "name": "Direct instruction",
+        "minutes": 9,
+        "teacher_actions": [
+          "Model the method step by step: Rectangle 6 cm x 4 cm: P = 2(6 + 4) = 20 cm, A = 6 x 4 = 24 cm²",
+          "Introduce vocabulary: area, perimeter, square unit, base, height, composite shape.",
+          "Name the misconception: Confusing area with perimeter."
+        ],
+        "student_actions": [
+          "Copy the worked example and annotate each step."
+        ],
+        "differentiation": "Pause after each step for a thumbs check; re-model for the support group."
+      },
+      {
+        "name": "Guided practice",
+        "minutes": 9,
+        "teacher_actions": [
+          "Solve two problems together using 'I do, we do, you do'.",
+          "Circulate to the 3 learners in the support group first."
+        ],
+        "student_actions": [
+          "Attempt each problem, then check with a partner before the reveal."
+        ],
+        "differentiation": "Extension learners explain the method to the class instead of copying."
+      },
+      {
+        "name": "Independent practice",
+        "minutes": 12,
+        "teacher_actions": [
+          "Hand out the three worksheets by readiness level.",
+          "Run a 2-minute mid-point check on the first two items."
+        ],
+        "student_actions": [
+          "Support (3): scaffolded sheet. Core (7): grade-level sheet. Extension (2): reasoning sheet."
+        ],
+        "differentiation": "Learners may move up a level after three correct answers in a row."
+      },
+      {
+        "name": "Exit ticket",
+        "minutes": 8,
+        "teacher_actions": [
+          "Collect the exit ticket and sort into 'secure / nearly / not yet'."
+        ],
+        "student_actions": [
+          "Answer three questions independently without notes."
+        ],
+        "differentiation": "Read questions aloud for learners who need it."
+      }
+    ],
+    "grouping_notes": "12 learners: 3 support, 7 core, 2 extension. Seat the support group near the board; pair one extension learner with each core table during guided practice.",
+    "exit_ticket": [
+      {
+        "id": "E1",
+        "prompt": "A rectangle has an area of 126 m² and a width of 9 m. Find its length.",
+        "answer": "14 m",
+        "kind": "rect_missing_side",
+        "params": {
+          "area": 126,
+          "w": 9
+        },
+        "bloom_level": "Apply",
+        "difficulty": 3.26
+      },
+      {
+        "id": "E2",
+        "prompt": "Find the area of a triangle with base 7 m and height 5 m.",
+        "answer": "17.5 m²",
+        "kind": "tri_area",
+        "params": {
+          "b": 7,
+          "h": 5
+        },
+        "bloom_level": "Apply",
+        "difficulty": 2.54
+      },
+      {
+        "id": "E3",
+        "prompt": "A rectangle has an area of 35 m² and a width of 5 m. Find its length.",
+        "answer": "7 m",
+        "kind": "rect_missing_side",
+        "params": {
+          "area": 35,
+          "w": 5
+        },
+        "bloom_level": "Apply",
+        "difficulty": 2.93
+      }
+    ]
+  },
+  "worksheets": [
+    {
+      "level": "support",
+      "title": "Area and Perimeter",
+      "instructions": "Read each question. Use the model to help you. Write your answer in the box. Show one step.",
+      "hint": "Look at the example first. Do one step at a time.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "A rectangle is 9 cm long and 2 cm wide. Find the area.",
+          "answer": "18 cm²",
+          "kind": "rect_area",
+          "params": {
+            "l": 9,
+            "w": 2
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.6
+        },
+        {
+          "id": "Q2",
+          "prompt": "A rectangle is 7 cm long and 8 cm wide. Find the perimeter.",
+          "answer": "30 cm",
+          "kind": "rect_perimeter",
+          "params": {
+            "l": 7,
+            "w": 8
+          },
+          "bloom_level": "Remember",
+          "difficulty": 1.57
+        },
+        {
+          "id": "Q3",
+          "prompt": "A rectangle is 4 cm long and 6 cm wide. Find the area.",
+          "answer": "24 cm²",
+          "kind": "rect_area",
+          "params": {
+            "l": 4,
+            "w": 6
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.51
+        },
+        {
+          "id": "Q4",
+          "prompt": "A rectangle is 6 cm long and 3 cm wide. Find the perimeter.",
+          "answer": "18 cm",
+          "kind": "rect_perimeter",
+          "params": {
+            "l": 6,
+            "w": 3
+          },
+          "bloom_level": "Remember",
+          "difficulty": 1.51
+        },
+        {
+          "id": "Q5",
+          "prompt": "A rectangle is 3 cm long and 7 cm wide. Find the area.",
+          "answer": "21 cm²",
+          "kind": "rect_area",
+          "params": {
+            "l": 3,
+            "w": 7
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.54
+        }
+      ]
+    },
+    {
+      "level": "core",
+      "title": "Area and Perimeter",
+      "instructions": "Answer every question and show your working clearly. Check each answer by substituting or estimating before moving on.",
+      "hint": "Give exact answers in simplest form and include units where needed.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "A rectangle has an area of 40 m² and a width of 4 m. Find its length.",
+          "answer": "10 m",
+          "kind": "rect_missing_side",
+          "params": {
+            "area": 40,
+            "w": 4
+          },
+          "bloom_level": "Apply",
+          "difficulty": 2.97
+        },
+        {
+          "id": "Q2",
+          "prompt": "Find the area of a triangle with base 12 m and height 4 m.",
+          "answer": "24 m²",
+          "kind": "tri_area",
+          "params": {
+            "b": 12,
+            "h": 4
+          },
+          "bloom_level": "Apply",
+          "difficulty": 2.67
+        },
+        {
+          "id": "Q3",
+          "prompt": "A rectangle has an area of 91 m² and a width of 7 m. Find its length.",
+          "answer": "13 m",
+          "kind": "rect_missing_side",
+          "params": {
+            "area": 91,
+            "w": 7
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.18
+        },
+        {
+          "id": "Q4",
+          "prompt": "Find the area of a triangle with base 6 m and height 11 m.",
+          "answer": "33 m²",
+          "kind": "tri_area",
+          "params": {
+            "b": 6,
+            "h": 11
+          },
+          "bloom_level": "Apply",
+          "difficulty": 2.65
+        },
+        {
+          "id": "Q5",
+          "prompt": "A rectangle has an area of 70 m² and a width of 5 m. Find its length.",
+          "answer": "14 m",
+          "kind": "rect_missing_side",
+          "params": {
+            "area": 70,
+            "w": 5
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.11
+        }
+      ]
+    },
+    {
+      "level": "extension",
+      "title": "Area and Perimeter",
+      "instructions": "Solve each problem, then justify your reasoning in complete sentences. Where a claim is presented, evaluate its validity and identify the underlying misconception before providing a corrected solution.",
+      "hint": "Consider whether an alternative strategy would be more efficient.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "The same kind of L-shape: a 4 m by 3 m corner is removed from a 15 m by 9 m rectangle. Determine the perimeter and explain why it equals or differs from the original rectangle's perimeter.",
+          "answer": "48 m",
+          "kind": "l_shape_perimeter",
+          "params": {
+            "L": 15,
+            "W": 9,
+            "l2": 4,
+            "w2": 3
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 4.72
+        },
+        {
+          "id": "Q2",
+          "prompt": "An L-shaped patio is made by removing a 6 m by 4 m corner from a 18 m by 13 m rectangle. Calculate the area of the patio and describe your strategy.",
+          "answer": "210 m²",
+          "kind": "l_shape_area",
+          "params": {
+            "L": 18,
+            "W": 13,
+            "l2": 6,
+            "w2": 4
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 4.77
+        },
+        {
+          "id": "Q3",
+          "prompt": "The same kind of L-shape: a 2 m by 2 m corner is removed from a 18 m by 8 m rectangle. Determine the perimeter and explain why it equals or differs from the original rectangle's perimeter.",
+          "answer": "52 m",
+          "kind": "l_shape_perimeter",
+          "params": {
+            "L": 18,
+            "W": 8,
+            "l2": 2,
+            "w2": 2
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 4.77
+        },
+        {
+          "id": "Q4",
+          "prompt": "An L-shaped patio is made by removing a 2 m by 5 m corner from a 10 m by 12 m rectangle. Calculate the area of the patio and describe your strategy.",
+          "answer": "110 m²",
+          "kind": "l_shape_area",
+          "params": {
+            "L": 10,
+            "W": 12,
+            "l2": 2,
+            "w2": 5
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 4.67
+        },
+        {
+          "id": "Q5",
+          "prompt": "The same kind of L-shape: a 3 m by 2 m corner is removed from a 13 m by 8 m rectangle. Determine the perimeter and explain why it equals or differs from the original rectangle's perimeter.",
+          "answer": "42 m",
+          "kind": "l_shape_perimeter",
+          "params": {
+            "L": 13,
+            "W": 8,
+            "l2": 3,
+            "w2": 2
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 4.69
+        }
+      ]
+    }
+  ],
+  "backend": "offline-template",
+  "meta": {
+    "topic_key": "area_perimeter",
+    "quality_score": 1.0
+  }
+}

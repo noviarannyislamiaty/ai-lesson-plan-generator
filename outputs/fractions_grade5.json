@@ -1,0 +1,437 @@
+{
+  "request": {
+    "subject": "Mathematics",
+    "grade": 5,
+    "topic": "Adding and subtracting fractions",
+    "learning_objective": "add and subtract fractions with unlike denominators and give answers in simplest form",
+    "duration_minutes": 60,
+    "class_profile": {
+      "support": 6,
+      "core": 14,
+      "extension": 5
+    },
+    "items_per_worksheet": 6,
+    "seed": 7,
+    "client_name": "Brightpath Tutoring Co. (fictional)"
+  },
+  "plan": {
+    "title": "Adding and Subtracting Fractions (Grade 5)",
+    "subject": "Mathematics",
+    "grade": 5,
+    "topic": "Adding and Subtracting Fractions",
+    "duration_minutes": 60,
+    "objectives": [
+      {
+        "bloom_level": "Understand",
+        "verb": "explain",
+        "text": "Learners will explain the key vocabulary of adding and subtracting fractions (numerator, denominator, equivalent fraction) using a visual model.",
+        "target_group": "support"
+      },
+      {
+        "bloom_level": "Apply",
+        "verb": "calculate",
+        "text": "Learners will calculate adding and subtracting fractions problems accurately: add and subtract fractions with unlike denominators and give answers in simplest form.",
+        "target_group": "all"
+      },
+      {
+        "bloom_level": "Analyze",
+        "verb": "analyze",
+        "text": "Learners will analyze worked solutions to locate the step where a common error occurs.",
+        "target_group": "core"
+      },
+      {
+        "bloom_level": "Evaluate",
+        "verb": "justify",
+        "text": "Learners will justify their method in a written sentence and critique a peer's claim about adding and subtracting fractions.",
+        "target_group": "extension"
+      }
+    ],
+    "materials": [
+      "Fraction strips",
+      "Mini whiteboards",
+      "Number line poster",
+      "Differentiated worksheets (support / core / extension)"
+    ],
+    "phases": [
+      {
+        "name": "Warm-up",
+        "minutes": 9,
+        "teacher_actions": [
+          "Display the starter: Shade 1/2, 2/4 and 4/8 of three identical bars. What do you notice?",
+          "Cold-call three learners to share what they notice."
+        ],
+        "student_actions": [
+          "Work on mini whiteboards individually, then compare with a partner."
+        ],
+        "differentiation": "Support group receives a partially completed model."
+      },
+      {
+        "name": "Direct instruction",
+        "minutes": 13,
+        "teacher_actions": [
+          "Model the method step by step: 1/3 + 1/4 = 4/12 + 3/12 = 7/12",
+          "Introduce vocabulary: numerator, denominator, equivalent fraction, common denominator, simplest form.",
+          "Name the misconception: Adding numerators and denominators separately (1/2 + 1/3 = 2/5)."
+        ],
+        "student_actions": [
+          "Copy the worked example and annotate each step."
+        ],
+        "differentiation": "Pause after each step for a thumbs check; re-model for the support group."
+      },
+      {
+        "name": "Guided practice",
+        "minutes": 13,
+        "teacher_actions": [
+          "Solve two problems together using 'I do, we do, you do'.",
+          "Circulate to the 6 learners in the support group first."
+        ],
+        "student_actions": [
+          "Attempt each problem, then check with a partner before the reveal."
+        ],
+        "differentiation": "Extension learners explain the method to the class instead of copying."
+      },
+      {
+        "name": "Independent practice",
+        "minutes": 16,
+        "teacher_actions": [
+          "Hand out the three worksheets by readiness level.",
+          "Run a 2-minute mid-point check on the first two items."
+        ],
+        "student_actions": [
+          "Support (6): scaffolded sheet. Core (14): grade-level sheet. Extension (5): reasoning sheet."
+        ],
+        "differentiation": "Learners may move up a level after three correct answers in a row."
+      },
+      {
+        "name": "Exit ticket",
+        "minutes": 9,
+        "teacher_actions": [
+          "Collect the exit ticket and sort into 'secure / nearly / not yet'."
+        ],
+        "student_actions": [
+          "Answer three questions independently without notes."
+        ],
+        "differentiation": "Read questions aloud for learners who need it."
+      }
+    ],
+    "grouping_notes": "25 learners: 6 support, 14 core, 5 extension. Seat the support group near the board; pair one extension learner with each core table during guided practice.",
+    "exit_ticket": [
+      {
+        "id": "E1",
+        "prompt": "Work out 2/3 - 1/5. Give the answer in simplest form.",
+        "answer": "7/15",
+        "kind": "frac_sub_unlike",
+        "params": {
+          "a": 2,
+          "b": 3,
+          "c": 1,
+          "d": 5
+        },
+        "bloom_level": "Apply",
+        "difficulty": 3.47
+      },
+      {
+        "id": "E2",
+        "prompt": "Work out 7/8 + 1/3. Give the answer in simplest form.",
+        "answer": "29/24",
+        "kind": "frac_add_unlike",
+        "params": {
+          "a": 7,
+          "b": 8,
+          "c": 1,
+          "d": 3
+        },
+        "bloom_level": "Apply",
+        "difficulty": 3.57
+      },
+      {
+        "id": "E3",
+        "prompt": "Work out 3/5 - 1/2. Give the answer in simplest form.",
+        "answer": "1/10",
+        "kind": "frac_sub_unlike",
+        "params": {
+          "a": 3,
+          "b": 5,
+          "c": 1,
+          "d": 2
+        },
+        "bloom_level": "Apply",
+        "difficulty": 3.47
+      }
+    ]
+  },
+  "worksheets": [
+    {
+      "level": "support",
+      "title": "Adding and Subtracting Fractions",
+      "instructions": "Read each question. Use the model to help you. Write your answer in the box. Show one step.",
+      "hint": "Look at the example first. Do one step at a time.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "Write 5/15 in its simplest form.",
+          "answer": "1/3",
+          "kind": "frac_simplify",
+          "params": {
+            "n": 5,
+            "d": 15
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.72
+        },
+        {
+          "id": "Q2",
+          "prompt": "Add the fractions. 2/8 + 4/8 = ?",
+          "answer": "3/4",
+          "kind": "frac_add_same",
+          "params": {
+            "a": 2,
+            "b": 4,
+            "d": 8
+          },
+          "bloom_level": "Remember",
+          "difficulty": 1.57
+        },
+        {
+          "id": "Q3",
+          "prompt": "Write 6/9 in its simplest form.",
+          "answer": "2/3",
+          "kind": "frac_simplify",
+          "params": {
+            "n": 6,
+            "d": 9
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.6
+        },
+        {
+          "id": "Q4",
+          "prompt": "Add the fractions. 4/6 + 1/6 = ?",
+          "answer": "5/6",
+          "kind": "frac_add_same",
+          "params": {
+            "a": 4,
+            "b": 1,
+            "d": 6
+          },
+          "bloom_level": "Remember",
+          "difficulty": 1.51
+        },
+        {
+          "id": "Q5",
+          "prompt": "Write 3/9 in its simplest form.",
+          "answer": "1/3",
+          "kind": "frac_simplify",
+          "params": {
+            "n": 3,
+            "d": 9
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.6
+        },
+        {
+          "id": "Q6",
+          "prompt": "Add the fractions. 4/10 + 4/10 = ?",
+          "answer": "4/5",
+          "kind": "frac_add_same",
+          "params": {
+            "a": 4,
+            "b": 4,
+            "d": 10
+          },
+          "bloom_level": "Remember",
+          "difficulty": 1.62
+        }
+      ]
+    },
+    {
+      "level": "core",
+      "title": "Adding and Subtracting Fractions",
+      "instructions": "Answer every question and show your working clearly. Check each answer by substituting or estimating before moving on.",
+      "hint": "Give exact answers in simplest form and include units where needed.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "Work out 5/8 - 1/4. Give the answer in simplest form.",
+          "answer": "3/8",
+          "kind": "frac_sub_unlike",
+          "params": {
+            "a": 5,
+            "b": 8,
+            "c": 1,
+            "d": 4
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.57
+        },
+        {
+          "id": "Q2",
+          "prompt": "Work out 1/8 + 1/5. Give the answer in simplest form.",
+          "answer": "13/40",
+          "kind": "frac_add_unlike",
+          "params": {
+            "a": 1,
+            "b": 8,
+            "c": 1,
+            "d": 5
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.57
+        },
+        {
+          "id": "Q3",
+          "prompt": "Work out 5/6 - 1/3. Give the answer in simplest form.",
+          "answer": "1/2",
+          "kind": "frac_sub_unlike",
+          "params": {
+            "a": 5,
+            "b": 6,
+            "c": 1,
+            "d": 3
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.51
+        },
+        {
+          "id": "Q4",
+          "prompt": "Work out 3/6 + 1/2. Give the answer in simplest form.",
+          "answer": "1",
+          "kind": "frac_add_unlike",
+          "params": {
+            "a": 3,
+            "b": 6,
+            "c": 1,
+            "d": 2
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.51
+        },
+        {
+          "id": "Q5",
+          "prompt": "Work out 1/2 - 1/8. Give the answer in simplest form.",
+          "answer": "3/8",
+          "kind": "frac_sub_unlike",
+          "params": {
+            "a": 1,
+            "b": 2,
+            "c": 1,
+            "d": 8
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.57
+        },
+        {
+          "id": "Q6",
+          "prompt": "Work out 1/3 + 1/4. Give the answer in simplest form.",
+          "answer": "7/12",
+          "kind": "frac_add_unlike",
+          "params": {
+            "a": 1,
+            "b": 3,
+            "c": 1,
+            "d": 4
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.42
+        }
+      ]
+    },
+    {
+      "level": "extension",
+      "title": "Adding and Subtracting Fractions",
+      "instructions": "Solve each problem, then justify your reasoning in complete sentences. Where a claim is presented, evaluate its validity and identify the underlying misconception before providing a corrected solution.",
+      "hint": "Consider whether an alternative strategy would be more efficient.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "Calculate 2/3 divided by 2/2, then decide whether the result is greater or smaller than 2/3 and explain why.",
+          "answer": "2/3",
+          "kind": "frac_div",
+          "params": {
+            "a": 2,
+            "b": 3,
+            "c": 2,
+            "d": 2
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 3.36
+        },
+        {
+          "id": "Q2",
+          "prompt": "A classmate claims that 1/4 + 1/2 = 2/6. Evaluate the claim, identify the misconception, and determine the correct sum.",
+          "answer": "3/4",
+          "kind": "frac_add_unlike",
+          "params": {
+            "a": 1,
+            "b": 4,
+            "c": 1,
+            "d": 2
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 3.42
+        },
+        {
+          "id": "Q3",
+          "prompt": "A community garden uses 1/8 of its beds for tomatoes and 1/6 for beans. What fraction of the beds remains for other crops? Justify each step.",
+          "answer": "17/24",
+          "kind": "frac_remaining",
+          "params": {
+            "a": 1,
+            "b": 8,
+            "c": 1,
+            "d": 6
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 5.57
+        },
+        {
+          "id": "Q4",
+          "prompt": "Calculate 4/5 divided by 1/2, then decide whether the result is greater or smaller than 4/5 and explain why.",
+          "answer": "8/5",
+          "kind": "frac_div",
+          "params": {
+            "a": 4,
+            "b": 5,
+            "c": 1,
+            "d": 2
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 3.47
+        },
+        {
+          "id": "Q5",
+          "prompt": "A classmate claims that 1/2 + 1/6 = 2/8. Evaluate the claim, identify the misconception, and determine the correct sum.",
+          "answer": "2/3",
+          "kind": "frac_add_unlike",
+          "params": {
+            "a": 1,
+            "b": 2,
+            "c": 1,
+            "d": 6
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 3.51
+        },
+        {
+          "id": "Q6",
+          "prompt": "A community garden uses 1/5 of its beds for tomatoes and 1/6 for beans. What fraction of the beds remains for other crops? Justify each step.",
+          "answer": "19/30",
+          "kind": "frac_remaining",
+          "params": {
+            "a": 1,
+            "b": 5,
+            "c": 1,
+            "d": 6
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 5.51
+        }
+      ]
+    }
+  ],
+  "backend": "offline-template",
+  "meta": {
+    "topic_key": "fractions",
+    "quality_score": 1.0
+  }
+}

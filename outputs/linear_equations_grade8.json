@@ -1,0 +1,422 @@
+{
+  "request": {
+    "subject": "Mathematics",
+    "grade": 8,
+    "topic": "Solving linear equations",
+    "learning_objective": "solve two-step linear equations and equations with the variable on both sides",
+    "duration_minutes": 75,
+    "class_profile": {
+      "support": 4,
+      "core": 12,
+      "extension": 8
+    },
+    "items_per_worksheet": 6,
+    "seed": 11,
+    "client_name": "Brightpath Tutoring Co. (fictional)"
+  },
+  "plan": {
+    "title": "Solving Linear Equations (Grade 8)",
+    "subject": "Mathematics",
+    "grade": 8,
+    "topic": "Solving Linear Equations",
+    "duration_minutes": 75,
+    "objectives": [
+      {
+        "bloom_level": "Understand",
+        "verb": "explain",
+        "text": "Learners will explain the key vocabulary of solving linear equations (variable, coefficient, constant) using a visual model.",
+        "target_group": "support"
+      },
+      {
+        "bloom_level": "Apply",
+        "verb": "calculate",
+        "text": "Learners will calculate solving linear equations problems accurately: solve two-step linear equations and equations with the variable on both sides.",
+        "target_group": "all"
+      },
+      {
+        "bloom_level": "Analyze",
+        "verb": "analyze",
+        "text": "Learners will analyze worked solutions to locate the step where a common error occurs.",
+        "target_group": "core"
+      },
+      {
+        "bloom_level": "Evaluate",
+        "verb": "justify",
+        "text": "Learners will justify their method in a written sentence and critique a peer's claim about solving linear equations.",
+        "target_group": "extension"
+      }
+    ],
+    "materials": [
+      "Balance-scale diagram",
+      "Algebra tiles",
+      "Mini whiteboards",
+      "Differentiated worksheets (support / core / extension)"
+    ],
+    "phases": [
+      {
+        "name": "Warm-up",
+        "minutes": 11,
+        "teacher_actions": [
+          "Display the starter: I think of a number, multiply it by 3 and add 4. I get 19. What is it?",
+          "Cold-call three learners to share what they notice."
+        ],
+        "student_actions": [
+          "Work on mini whiteboards individually, then compare with a partner."
+        ],
+        "differentiation": "Support group receives a partially completed model."
+      },
+      {
+        "name": "Direct instruction",
+        "minutes": 16,
+        "teacher_actions": [
+          "Model the method step by step: 3x + 4 = 19  ->  3x = 15  ->  x = 5",
+          "Introduce vocabulary: variable, coefficient, constant, inverse operation, solution.",
+          "Name the misconception: Applying an operation to only one side of the equation."
+        ],
+        "student_actions": [
+          "Copy the worked example and annotate each step."
+        ],
+        "differentiation": "Pause after each step for a thumbs check; re-model for the support group."
+      },
+      {
+        "name": "Guided practice",
+        "minutes": 16,
+        "teacher_actions": [
+          "Solve two problems together using 'I do, we do, you do'.",
+          "Circulate to the 4 learners in the support group first."
+        ],
+        "student_actions": [
+          "Attempt each problem, then check with a partner before the reveal."
+        ],
+        "differentiation": "Extension learners explain the method to the class instead of copying."
+      },
+      {
+        "name": "Independent practice",
+        "minutes": 20,
+        "teacher_actions": [
+          "Hand out the three worksheets by readiness level.",
+          "Run a 2-minute mid-point check on the first two items."
+        ],
+        "student_actions": [
+          "Support (4): scaffolded sheet. Core (12): grade-level sheet. Extension (8): reasoning sheet."
+        ],
+        "differentiation": "Learners may move up a level after three correct answers in a row."
+      },
+      {
+        "name": "Exit ticket",
+        "minutes": 12,
+        "teacher_actions": [
+          "Collect the exit ticket and sort into 'secure / nearly / not yet'."
+        ],
+        "student_actions": [
+          "Answer three questions independently without notes."
+        ],
+        "differentiation": "Read questions aloud for learners who need it."
+      }
+    ],
+    "grouping_notes": "24 learners: 4 support, 12 core, 8 extension. Seat the support group near the board; pair one extension learner with each core table during guided practice.",
+    "exit_ticket": [
+      {
+        "id": "E1",
+        "prompt": "Solve for x: 9x + 5 = -13. Check your answer.",
+        "answer": "x = -2",
+        "kind": "lin_two_step",
+        "params": {
+          "a": 9,
+          "b": 5,
+          "c": -13
+        },
+        "bloom_level": "Apply",
+        "difficulty": 2.69
+      },
+      {
+        "id": "E2",
+        "prompt": "Solve for x: 9x + 2 = -43. Check your answer.",
+        "answer": "x = -5",
+        "kind": "lin_two_step",
+        "params": {
+          "a": 9,
+          "b": 2,
+          "c": -43
+        },
+        "bloom_level": "Apply",
+        "difficulty": 2.99
+      },
+      {
+        "id": "E3",
+        "prompt": "Solve for x: 4x - 8 = -28. Check your answer.",
+        "answer": "x = -5",
+        "kind": "lin_two_step",
+        "params": {
+          "a": 4,
+          "b": -8,
+          "c": -28
+        },
+        "bloom_level": "Apply",
+        "difficulty": 2.88
+      }
+    ]
+  },
+  "worksheets": [
+    {
+      "level": "support",
+      "title": "Solving Linear Equations",
+      "instructions": "Read each question. Use the model to help you. Write your answer in the box. Show one step.",
+      "hint": "Look at the example first. Do one step at a time.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "Solve. 4x = 36",
+          "answer": "x = 9",
+          "kind": "lin_mul",
+          "params": {
+            "a": 4,
+            "b": 36
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.94
+        },
+        {
+          "id": "Q2",
+          "prompt": "Solve. x + 7 = 12",
+          "answer": "x = 5",
+          "kind": "lin_add",
+          "params": {
+            "a": 7,
+            "b": 12
+          },
+          "bloom_level": "Remember",
+          "difficulty": 1.67
+        },
+        {
+          "id": "Q3",
+          "prompt": "Solve. 4x = 8",
+          "answer": "x = 2",
+          "kind": "lin_mul",
+          "params": {
+            "a": 4,
+            "b": 8
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.57
+        },
+        {
+          "id": "Q4",
+          "prompt": "Solve. x + 7 = 14",
+          "answer": "x = 7",
+          "kind": "lin_add",
+          "params": {
+            "a": 7,
+            "b": 14
+          },
+          "bloom_level": "Remember",
+          "difficulty": 1.71
+        },
+        {
+          "id": "Q5",
+          "prompt": "Solve. 3x = 30",
+          "answer": "x = 10",
+          "kind": "lin_mul",
+          "params": {
+            "a": 3,
+            "b": 30
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.89
+        },
+        {
+          "id": "Q6",
+          "prompt": "Solve. x + 2 = 7",
+          "answer": "x = 5",
+          "kind": "lin_add",
+          "params": {
+            "a": 2,
+            "b": 7
+          },
+          "bloom_level": "Remember",
+          "difficulty": 1.54
+        }
+      ]
+    },
+    {
+      "level": "core",
+      "title": "Solving Linear Equations",
+      "instructions": "Answer every question and show your working clearly. Check each answer by substituting or estimating before moving on.",
+      "hint": "Give exact answers in simplest form and include units where needed.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "Solve for x: 8x - 14 = -54. Check your answer.",
+          "answer": "x = -5",
+          "kind": "lin_two_step",
+          "params": {
+            "a": 8,
+            "b": -14,
+            "c": -54
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.04
+        },
+        {
+          "id": "Q2",
+          "prompt": "Solve for x: 8x + 9 = 89. Check your answer.",
+          "answer": "x = 10",
+          "kind": "lin_two_step",
+          "params": {
+            "a": 8,
+            "b": 9,
+            "c": 89
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.17
+        },
+        {
+          "id": "Q3",
+          "prompt": "Solve for x: 8x - 10 = -34. Check your answer.",
+          "answer": "x = -3",
+          "kind": "lin_two_step",
+          "params": {
+            "a": 8,
+            "b": -10,
+            "c": -34
+          },
+          "bloom_level": "Apply",
+          "difficulty": 2.93
+        },
+        {
+          "id": "Q4",
+          "prompt": "Solve for x: 6x + 15 = 3. Check your answer.",
+          "answer": "x = -2",
+          "kind": "lin_two_step",
+          "params": {
+            "a": 6,
+            "b": 15,
+            "c": 3
+          },
+          "bloom_level": "Apply",
+          "difficulty": 2.72
+        },
+        {
+          "id": "Q5",
+          "prompt": "Solve for x: 5x + 14 = 74. Check your answer.",
+          "answer": "x = 12",
+          "kind": "lin_two_step",
+          "params": {
+            "a": 5,
+            "b": 14,
+            "c": 74
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.13
+        },
+        {
+          "id": "Q6",
+          "prompt": "Solve for x: 5x - 4 = 1. Check your answer.",
+          "answer": "x = 1",
+          "kind": "lin_two_step",
+          "params": {
+            "a": 5,
+            "b": -4,
+            "c": 1
+          },
+          "bloom_level": "Apply",
+          "difficulty": 2.47
+        }
+      ]
+    },
+    {
+      "level": "extension",
+      "title": "Solving Linear Equations",
+      "instructions": "Solve each problem, then justify your reasoning in complete sentences. Where a claim is presented, evaluate its validity and identify the underlying misconception before providing a corrected solution.",
+      "hint": "Consider whether an alternative strategy would be more efficient.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "A bicycle rental charges a 10 dollar booking fee plus 4 dollars per hour. A family paid 34 dollars. Write an equation, solve it, and interpret the solution in context.",
+          "answer": "x = 6 hours",
+          "kind": "lin_word",
+          "params": {
+            "fee": 10,
+            "rate": 4,
+            "total": 34
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 4.93
+        },
+        {
+          "id": "Q2",
+          "prompt": "Solve 2x - 6 = 5x - 30, then explain which step removes the variable from one side.",
+          "answer": "x = 8",
+          "kind": "lin_both_sides",
+          "params": {
+            "a": 2,
+            "b": -6,
+            "c": 5,
+            "d": -30
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 3.89
+        },
+        {
+          "id": "Q3",
+          "prompt": "A bicycle rental charges a 15 dollar booking fee plus 9 dollars per hour. A family paid 60 dollars. Write an equation, solve it, and interpret the solution in context.",
+          "answer": "x = 5 hours",
+          "kind": "lin_word",
+          "params": {
+            "fee": 15,
+            "rate": 9,
+            "total": 60
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 5.07
+        },
+        {
+          "id": "Q4",
+          "prompt": "Solve 2x + 1 = 5x - 23, then explain which step removes the variable from one side.",
+          "answer": "x = 8",
+          "kind": "lin_both_sides",
+          "params": {
+            "a": 2,
+            "b": 1,
+            "c": 5,
+            "d": -23
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 3.83
+        },
+        {
+          "id": "Q5",
+          "prompt": "A bicycle rental charges a 15 dollar booking fee plus 9 dollars per hour. A family paid 78 dollars. Write an equation, solve it, and interpret the solution in context.",
+          "answer": "x = 7 hours",
+          "kind": "lin_word",
+          "params": {
+            "fee": 15,
+            "rate": 9,
+            "total": 78
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 5.14
+        },
+        {
+          "id": "Q6",
+          "prompt": "Solve 3x + 2 = 5x + 0, then explain which step removes the variable from one side.",
+          "answer": "x = 1",
+          "kind": "lin_both_sides",
+          "params": {
+            "a": 3,
+            "b": 2,
+            "c": 5,
+            "d": 0
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 3.47
+        }
+      ]
+    }
+  ],
+  "backend": "offline-template",
+  "meta": {
+    "topic_key": "linear_equations",
+    "quality_score": 1.0
+  }
+}

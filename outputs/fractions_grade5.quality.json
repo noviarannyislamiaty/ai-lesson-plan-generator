@@ -1,0 +1,74 @@
+{
+  "checks": [
+    {
+      "name": "timing_sums_to_duration",
+      "passed": true,
+      "detail": "phases sum to 60 min, lesson is 60 min"
+    },
+    {
+      "name": "phase_sequence",
+      "passed": true,
+      "detail": "expected Warm-up > Direct instruction > Guided practice > Independent practice > Exit ticket"
+    },
+    {
+      "name": "no_empty_phase",
+      "passed": true,
+      "detail": "every phase gets at least 3 minutes"
+    },
+    {
+      "name": "bloom_breadth",
+      "passed": true,
+      "detail": "5 distinct Bloom levels: ['Remember', 'Understand', 'Apply', 'Analyze', 'Evaluate']"
+    },
+    {
+      "name": "bloom_higher_order_objective",
+      "passed": true,
+      "detail": "at least one objective at Analyze or above"
+    },
+    {
+      "name": "extension_is_higher_order",
+      "passed": true,
+      "detail": "6 extension items at Analyze or above"
+    },
+    {
+      "name": "answer_keys_correct",
+      "passed": true,
+      "detail": "21/21 recomputed answers match; 0 not machine-checkable"
+    },
+    {
+      "name": "support_readable_for_grade",
+      "passed": true,
+      "detail": "support FK grade 0.38 vs learner grade 5"
+    },
+    {
+      "name": "readability_gradient",
+      "passed": true,
+      "detail": "FK grades by level: {'support': 0.38, 'core': 3.12, 'extension': 8.14}"
+    },
+    {
+      "name": "difficulty_gradient",
+      "passed": true,
+      "detail": "mean difficulty by level: {'support': 1.6, 'core': 3.52, 'extension': 4.14}"
+    },
+    {
+      "name": "three_levels_present",
+      "passed": true,
+      "detail": "support, core and extension worksheets present"
+    }
+  ],
+  "answer_errors": [],
+  "readability": {
+    "support": 0.38,
+    "core": 3.12,
+    "extension": 8.14
+  },
+  "difficulty": {
+    "support": 1.6,
+    "core": 3.52,
+    "extension": 4.14
+  },
+  "items_verified": 21,
+  "items_unverifiable": 0,
+  "passed": true,
+  "score": 1.0
+}

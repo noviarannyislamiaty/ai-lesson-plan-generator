@@ -1,0 +1,482 @@
+{
+  "request": {
+    "subject": "Mathematics",
+    "grade": 7,
+    "topic": "Percentages: discounts and percentage change",
+    "learning_objective": "find a percentage of an amount and calculate percentage increase and decrease",
+    "duration_minutes": 90,
+    "class_profile": {
+      "support": 8,
+      "core": 10,
+      "extension": 6
+    },
+    "items_per_worksheet": 8,
+    "seed": 21,
+    "client_name": "Brightpath Tutoring Co. (fictional)"
+  },
+  "plan": {
+    "title": "Percentages in Context (Grade 7)",
+    "subject": "Mathematics",
+    "grade": 7,
+    "topic": "Percentages in Context",
+    "duration_minutes": 90,
+    "objectives": [
+      {
+        "bloom_level": "Understand",
+        "verb": "explain",
+        "text": "Learners will explain the key vocabulary of percentages in context (percent, per hundred, increase) using a visual model.",
+        "target_group": "support"
+      },
+      {
+        "bloom_level": "Apply",
+        "verb": "calculate",
+        "text": "Learners will calculate percentages in context problems accurately: find a percentage of an amount and calculate percentage increase and decrease.",
+        "target_group": "all"
+      },
+      {
+        "bloom_level": "Analyze",
+        "verb": "analyze",
+        "text": "Learners will analyze worked solutions to locate the step where a common error occurs.",
+        "target_group": "core"
+      },
+      {
+        "bloom_level": "Evaluate",
+        "verb": "justify",
+        "text": "Learners will justify their method in a written sentence and critique a peer's claim about percentages in context.",
+        "target_group": "extension"
+      }
+    ],
+    "materials": [
+      "Hundred-square grids",
+      "Calculators (extension group only)",
+      "Price cards",
+      "Differentiated worksheets (support / core / extension)"
+    ],
+    "phases": [
+      {
+        "name": "Warm-up",
+        "minutes": 12,
+        "teacher_actions": [
+          "Display the starter: Shade 10%, 25% and 50% of three hundred-square grids.",
+          "Cold-call three learners to share what they notice."
+        ],
+        "student_actions": [
+          "Work on mini whiteboards individually, then compare with a partner."
+        ],
+        "differentiation": "Support group receives a partially completed model."
+      },
+      {
+        "name": "Direct instruction",
+        "minutes": 20,
+        "teacher_actions": [
+          "Model the method step by step: 15% of 80 = 10% of 80 + 5% of 80 = 8 + 4 = 12",
+          "Introduce vocabulary: percent, per hundred, increase, decrease, original value.",
+          "Name the misconception: Reversing a percentage increase by subtracting the same percentage."
+        ],
+        "student_actions": [
+          "Copy the worked example and annotate each step."
+        ],
+        "differentiation": "Pause after each step for a thumbs check; re-model for the support group."
+      },
+      {
+        "name": "Guided practice",
+        "minutes": 19,
+        "teacher_actions": [
+          "Solve two problems together using 'I do, we do, you do'.",
+          "Circulate to the 8 learners in the support group first."
+        ],
+        "student_actions": [
+          "Attempt each problem, then check with a partner before the reveal."
+        ],
+        "differentiation": "Extension learners explain the method to the class instead of copying."
+      },
+      {
+        "name": "Independent practice",
+        "minutes": 25,
+        "teacher_actions": [
+          "Hand out the three worksheets by readiness level.",
+          "Run a 2-minute mid-point check on the first two items."
+        ],
+        "student_actions": [
+          "Support (8): scaffolded sheet. Core (10): grade-level sheet. Extension (6): reasoning sheet."
+        ],
+        "differentiation": "Learners may move up a level after three correct answers in a row."
+      },
+      {
+        "name": "Exit ticket",
+        "minutes": 14,
+        "teacher_actions": [
+          "Collect the exit ticket and sort into 'secure / nearly / not yet'."
+        ],
+        "student_actions": [
+          "Answer three questions independently without notes."
+        ],
+        "differentiation": "Read questions aloud for learners who need it."
+      }
+    ],
+    "grouping_notes": "24 learners: 8 support, 10 core, 6 extension. Seat the support group near the board; pair one extension learner with each core table during guided practice.",
+    "exit_ticket": [
+      {
+        "id": "E1",
+        "prompt": "A price of $50 increases by 10%. What is the new price?",
+        "answer": "$55.00",
+        "kind": "pct_change_price",
+        "params": {
+          "price": 50,
+          "p": 10,
+          "direction": 1
+        },
+        "bloom_level": "Apply",
+        "difficulty": 4.02
+      },
+      {
+        "id": "E2",
+        "prompt": "Calculate 75% of 60.",
+        "answer": "45",
+        "kind": "pct_of",
+        "params": {
+          "p": 75,
+          "n": 60
+        },
+        "bloom_level": "Apply",
+        "difficulty": 3.13
+      },
+      {
+        "id": "E3",
+        "prompt": "A price of $120 decreases by 30%. What is the new price?",
+        "answer": "$84.00",
+        "kind": "pct_change_price",
+        "params": {
+          "price": 120,
+          "p": 30,
+          "direction": -1
+        },
+        "bloom_level": "Apply",
+        "difficulty": 4.25
+      }
+    ]
+  },
+  "worksheets": [
+    {
+      "level": "support",
+      "title": "Percentages in Context",
+      "instructions": "Read each question. Use the model to help you. Write your answer in the box. Show one step.",
+      "hint": "Look at the example first. Do one step at a time.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "Find 50% of 200.",
+          "answer": "100",
+          "kind": "pct_easy",
+          "params": {
+            "p": 50,
+            "n": 200
+          },
+          "bloom_level": "Remember",
+          "difficulty": 2.38
+        },
+        {
+          "id": "Q2",
+          "prompt": "Find 25% of 20.",
+          "answer": "5",
+          "kind": "pct_easy",
+          "params": {
+            "p": 25,
+            "n": 20
+          },
+          "bloom_level": "Understand",
+          "difficulty": 1.85
+        },
+        {
+          "id": "Q3",
+          "prompt": "Find 10% of 20.",
+          "answer": "2",
+          "kind": "pct_easy",
+          "params": {
+            "p": 10,
+            "n": 20
+          },
+          "bloom_level": "Remember",
+          "difficulty": 1.79
+        },
+        {
+          "id": "Q4",
+          "prompt": "Find 10% of 60.",
+          "answer": "6",
+          "kind": "pct_easy",
+          "params": {
+            "p": 10,
+            "n": 60
+          },
+          "bloom_level": "Remember",
+          "difficulty": 2.07
+        },
+        {
+          "id": "Q5",
+          "prompt": "Find 10% of 80.",
+          "answer": "8",
+          "kind": "pct_easy",
+          "params": {
+            "p": 10,
+            "n": 80
+          },
+          "bloom_level": "Remember",
+          "difficulty": 2.15
+        },
+        {
+          "id": "Q6",
+          "prompt": "Find 10% of 120.",
+          "answer": "12",
+          "kind": "pct_easy",
+          "params": {
+            "p": 10,
+            "n": 120
+          },
+          "bloom_level": "Remember",
+          "difficulty": 2.25
+        },
+        {
+          "id": "Q7",
+          "prompt": "Find 50% of 60.",
+          "answer": "30",
+          "kind": "pct_easy",
+          "params": {
+            "p": 50,
+            "n": 60
+          },
+          "bloom_level": "Remember",
+          "difficulty": 2.07
+        },
+        {
+          "id": "Q8",
+          "prompt": "Find 25% of 80.",
+          "answer": "20",
+          "kind": "pct_easy",
+          "params": {
+            "p": 25,
+            "n": 80
+          },
+          "bloom_level": "Understand",
+          "difficulty": 2.15
+        }
+      ]
+    },
+    {
+      "level": "core",
+      "title": "Percentages in Context",
+      "instructions": "Answer every question and show your working clearly. Check each answer by substituting or estimating before moving on.",
+      "hint": "Give exact answers in simplest form and include units where needed.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "A price of $120 increases by 15%. What is the new price?",
+          "answer": "$138.00",
+          "kind": "pct_change_price",
+          "params": {
+            "price": 120,
+            "p": 15,
+            "direction": 1
+          },
+          "bloom_level": "Apply",
+          "difficulty": 4.25
+        },
+        {
+          "id": "Q2",
+          "prompt": "Calculate 5% of 60.",
+          "answer": "3",
+          "kind": "pct_of",
+          "params": {
+            "p": 5,
+            "n": 60
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.07
+        },
+        {
+          "id": "Q3",
+          "prompt": "A price of $48 decreases by 30%. What is the new price?",
+          "answer": "$33.60",
+          "kind": "pct_change_price",
+          "params": {
+            "price": 48,
+            "p": 30,
+            "direction": -1
+          },
+          "bloom_level": "Apply",
+          "difficulty": 4.01
+        },
+        {
+          "id": "Q4",
+          "prompt": "Calculate 20% of 40.",
+          "answer": "8",
+          "kind": "pct_of",
+          "params": {
+            "p": 20,
+            "n": 40
+          },
+          "bloom_level": "Apply",
+          "difficulty": 2.97
+        },
+        {
+          "id": "Q5",
+          "prompt": "A price of $80 increases by 30%. What is the new price?",
+          "answer": "$104.00",
+          "kind": "pct_change_price",
+          "params": {
+            "price": 80,
+            "p": 30,
+            "direction": 1
+          },
+          "bloom_level": "Apply",
+          "difficulty": 4.15
+        },
+        {
+          "id": "Q6",
+          "prompt": "Calculate 5% of 40.",
+          "answer": "2",
+          "kind": "pct_of",
+          "params": {
+            "p": 5,
+            "n": 40
+          },
+          "bloom_level": "Apply",
+          "difficulty": 2.97
+        },
+        {
+          "id": "Q7",
+          "prompt": "A price of $80 increases by 25%. What is the new price?",
+          "answer": "$100.00",
+          "kind": "pct_change_price",
+          "params": {
+            "price": 80,
+            "p": 25,
+            "direction": 1
+          },
+          "bloom_level": "Apply",
+          "difficulty": 4.15
+        },
+        {
+          "id": "Q8",
+          "prompt": "Calculate 75% of 120.",
+          "answer": "90",
+          "kind": "pct_of",
+          "params": {
+            "p": 75,
+            "n": 120
+          },
+          "bloom_level": "Apply",
+          "difficulty": 3.25
+        }
+      ]
+    },
+    {
+      "level": "extension",
+      "title": "Percentages in Context",
+      "instructions": "Solve each problem, then justify your reasoning in complete sentences. Where a claim is presented, evaluate its validity and identify the underlying misconception before providing a corrected solution.",
+      "hint": "Consider whether an alternative strategy would be more efficient.",
+      "exercises": [
+        {
+          "id": "Q1",
+          "prompt": "Attendance at a science club changed from 50 to 40 students. Calculate the percentage change and analyze whether it represents growth or decline.",
+          "answer": "-20%",
+          "kind": "pct_change_between",
+          "params": {
+            "old": 50,
+            "new": 40
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 5.02
+        },
+        {
+          "id": "Q2",
+          "prompt": "After a 50% increase, a membership costs $240. Determine the original cost and explain why subtracting 50% of $240 gives the wrong answer.",
+          "answer": "$160",
+          "kind": "pct_reverse",
+          "params": {
+            "p": 50,
+            "final": 240
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 5.43
+        },
+        {
+          "id": "Q3",
+          "prompt": "Attendance at a science club changed from 50 to 80 students. Calculate the percentage change and analyze whether it represents growth or decline.",
+          "answer": "60%",
+          "kind": "pct_change_between",
+          "params": {
+            "old": 50,
+            "new": 80
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 5.15
+        },
+        {
+          "id": "Q4",
+          "prompt": "After a 50% increase, a membership costs $300. Determine the original cost and explain why subtracting 50% of $300 gives the wrong answer.",
+          "answer": "$200",
+          "kind": "pct_reverse",
+          "params": {
+            "p": 50,
+            "final": 300
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 5.49
+        },
+        {
+          "id": "Q5",
+          "prompt": "Attendance at a science club changed from 50 to 45 students. Calculate the percentage change and analyze whether it represents growth or decline.",
+          "answer": "-10%",
+          "kind": "pct_change_between",
+          "params": {
+            "old": 50,
+            "new": 45
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 5.02
+        },
+        {
+          "id": "Q6",
+          "prompt": "After a 20% increase, a membership costs $72. Determine the original cost and explain why subtracting 20% of $72 gives the wrong answer.",
+          "answer": "$60",
+          "kind": "pct_reverse",
+          "params": {
+            "p": 20,
+            "final": 72
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 5.12
+        },
+        {
+          "id": "Q7",
+          "prompt": "Attendance at a science club changed from 80 to 128 students. Calculate the percentage change and analyze whether it represents growth or decline.",
+          "answer": "60%",
+          "kind": "pct_change_between",
+          "params": {
+            "old": 80,
+            "new": 128
+          },
+          "bloom_level": "Analyze",
+          "difficulty": 5.27
+        },
+        {
+          "id": "Q8",
+          "prompt": "After a 10% increase, a membership costs $66. Determine the original cost and explain why subtracting 10% of $66 gives the wrong answer.",
+          "answer": "$60",
+          "kind": "pct_reverse",
+          "params": {
+            "p": 10,
+            "final": 66
+          },
+          "bloom_level": "Evaluate",
+          "difficulty": 5.1
+        }
+      ]
+    }
+  ],
+  "backend": "offline-template",
+  "meta": {
+    "topic_key": "percentages",
+    "quality_score": 1.0
+  }
+}
